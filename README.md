@@ -139,55 +139,30 @@ The system classifies conversations into one of the following 10 categories:
 
 
 
-
-\## 1 Clone Repository
-
-
-
-
-
 ```bash
+1\. Clone Repository
 
 git clone https://github.com/yourusername/customer-support-ai.git
-
 cd customer-support-ai
 
-
-
-2 Create Virtual Environment
+2\. Create Virtual Environment
 
 python -m venv venv
-
 venv\\Scripts\\activate   # Windows
 
-
-
-3 Install Dependencies
+3\. Install Dependencies
 
 pip install -r requirements.txt
 
-
-
-
-
-&nbsp;Recommended requirements.txt
+4\. Recommended requirements.txt
 
 torch==2.2.2+cpu
-
 torchvision==0.17.2+cpu
-
 torchaudio==2.2.2+cpu
-
 transformers==4.41.2
-
 numpy<2
-
 streamlit
-
 sentence-transformers
-
-
-
 
 
 ▶ Run Streamlit Dashboard
@@ -195,20 +170,7 @@ sentence-transformers
 streamlit run streamlit\_UI.py
 
 
-
-Open in browser:
-
-http://localhost:8501
-
-
-
-
-
-Input Format
-
-
-
-The system expects a JSON list of conversation messages:
+Input Format:The system expects a JSON list of conversation messages:
 
 [
   {
@@ -222,30 +184,17 @@ The system expects a JSON list of conversation messages:
 ]
 
 
-
 Output Example
 
-
-
 Summary of conversation
-
 Customer Emotion (ANGRY / CALM / NEUTRAL)
-
 Agent Emotion
-
 Predicted Telecom Topic
-
 Confidence score
-
-
-
 
 
 👨‍💻 Author
 
-
-
 Sajid Choudhary
-
 AI Engineer | NLP | Generative AI | LLM Systems
 
