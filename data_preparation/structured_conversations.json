@@ -1,0 +1,265 @@
+[
+    {
+        "conversation_id": 1,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Hello, I am facing continuous internet disconnection issues with my Airtel Xstream Fiber connection since yesterday evening. The WiFi keeps dropping every 10–15 minutes, which is affecting my work-from-home meetings. I have already restarted the router multiple times but the issue still persists. Kindly check and resolve this on priority."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, we regret the inconvenience caused. We have checked your connection status and there seems to be intermittent signal fluctuation in your area. Please allow us some time while we run a remote diagnostic test on your router."
+            },
+            {
+                "speaker": "customer",
+                "text": "Thank you for the quick response. Please let me know how long this will take, as I have an important client presentation in the afternoon. The connection just dropped again while I was replying to this email."
+            },
+            {
+                "speaker": "agent",
+                "text": "We understand your concern. Our technical team has identified a potential line disturbance in your locality. We are scheduling a field engineer visit within the next 24 hours to inspect the connection physically."
+            },
+            {
+                "speaker": "customer",
+                "text": "24 hours is too long. I rely completely on this connection for work. Is there any temporary fix or priority support available? This is causing serious inconvenience."
+            },
+            {
+                "speaker": "agent",
+                "text": "We sincerely apologize for the inconvenience. As an immediate step, we recommend resetting the router using the pin reset option for 10 seconds. Additionally, we have escalated your request to high priority and our engineer will try to visit sooner if possible."
+            },
+            {
+                "speaker": "customer",
+                "text": "I have already performed a full reset before contacting support. The issue still continues. Please confirm the exact time when the engineer will arrive."
+            },
+            {
+                "speaker": "agent",
+                "text": "Thank you for the confirmation. The engineer visit has now been scheduled for today between 2:00 PM and 4:00 PM. You will receive an SMS confirmation shortly."
+            },
+            {
+                "speaker": "customer",
+                "text": "Thank you for arranging the visit. I hope the issue gets permanently resolved. I will wait for the technician today."
+            },
+            {
+                "speaker": "agent",
+                "text": "The technician has updated that the external fiber line connector was slightly damaged and has now been replaced. Kindly confirm if your internet is working fine now."
+            },
+            {
+                "speaker": "customer",
+                "text": "Yes, the connection seems stable now and I have not faced any disconnections in the last hour. Thank you for resolving the issue promptly."
+            }
+        ]
+    },
+    {
+        "conversation_id": 2,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Hello, I am facing an issue with my Samsung split AC (1.5 Ton, 2023 model). It is running but not cooling properly for the past three days. The temperature does not go below 28°C even after running for hours. I request you to arrange a service visit at the earliest as it is extremely uncomfortable in this heat."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, we regret the inconvenience caused. Thank you for sharing the details of your Samsung AC. We have registered a service request, and our technician will visit your location within 24 hours to inspect the issue."
+            },
+            {
+                "speaker": "customer",
+                "text": "Thank you for scheduling the visit. Please ensure the technician carries necessary tools and spare parts, as I cannot afford repeated delays."
+            },
+            {
+                "speaker": "agent",
+                "text": "Certainly. We have updated the service request with your concern regarding insufficient cooling. The technician will check gas pressure, filters, and compressor performance during the visit."
+            },
+            {
+                "speaker": "customer",
+                "text": "The technician visited today and checked the AC briefly. He mentioned it might be a gas leakage issue but did not repair it. He said another team would contact me. I am disappointed because the problem still persists."
+            },
+            {
+                "speaker": "agent",
+                "text": "We sincerely apologize for the inconvenience. As per the technician's report, a detailed inspection is required to identify the source of the leakage. We are escalating this case to our senior technical team for further action."
+            },
+            {
+                "speaker": "customer",
+                "text": "This is not acceptable. I have already waited for one visit, and no resolution has been provided. The AC is still not cooling, and temperatures are rising daily. I request immediate repair or replacement if necessary."
+            },
+            {
+                "speaker": "agent",
+                "text": "We completely understand your frustration and apologize again for the inconvenience caused. We have marked your case as high priority, and a senior engineer will visit within the next 48 hours to resolve the issue permanently."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please confirm the exact visit time. I cannot keep taking leave from work repeatedly. I expect this issue to be resolved during the next visit without further excuses."
+            },
+            {
+                "speaker": "agent",
+                "text": "The senior engineer visit has been scheduled for tomorrow between 11:00 AM and 1:00 PM. Necessary spare parts will be arranged based on preliminary diagnosis."
+            },
+            {
+                "speaker": "customer",
+                "text": "I hope this time the issue gets resolved completely. Kindly ensure proper testing after repair before closing the service request."
+            }
+        ]
+    },
+    {
+        "conversation_id": 3,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Hello, I submitted my Mi 11X smartphone at your authorized service center last week due to a display flickering issue. The screen randomly turns green and becomes unresponsive. I was informed that it would be repaired within 3–4 working days, but I have not received any update yet. Please let me know the current status."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, thank you for contacting us. We apologize for the delay. As per our records, your device is currently under inspection, and the spare display unit is being arranged from our warehouse. We request you to kindly allow 2–3 more working days for resolution."
+            },
+            {
+                "speaker": "customer",
+                "text": "This is very disappointing. I was clearly told that the repair would be completed within four days. It has already been seven days now. I rely on this phone for office work and banking applications. The delay is causing serious inconvenience."
+            },
+            {
+                "speaker": "agent",
+                "text": "We sincerely regret the inconvenience caused. Due to high demand, there has been a delay in receiving the required display component. We assure you that we are prioritizing your request and will notify you once the part arrives."
+            },
+            {
+                "speaker": "customer",
+                "text": "Kindly confirm the exact expected delivery date of the spare part. Also, will I be provided with any standby device in the meantime? I cannot continue without a phone for an extended period."
+            },
+            {
+                "speaker": "agent",
+                "text": "At present, we do not have a standby device policy for this service center. However, we expect the display unit to arrive within the next 2 working days. Once received, the repair will be completed within 24 hours."
+            },
+            {
+                "speaker": "customer",
+                "text": "I understand the situation, but I request that this matter be escalated. If the repair is not completed within the promised timeline, I may have to consider raising a formal complaint. Please keep me informed."
+            }
+        ]
+    },
+    {
+        "conversation_id": 4,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Dear Support Team, I have noticed an unauthorized transaction of ₹18,750 on my credit card ending with 4582 dated 15th March at an international merchant named “TechZone Online”. I did not make this purchase, nor have I shared my card details with anyone. This transaction is highly suspicious. Kindly block my card immediately and initiate an investigation."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, thank you for bringing this to our attention. We understand the seriousness of the matter. We have temporarily blocked your credit card to prevent further transactions. Kindly confirm whether you have used your card on any international website recently."
+            },
+            {
+                "speaker": "customer",
+                "text": "No, I have not used my card for any international purchases recently. The last transaction I made was at a local grocery store. I am extremely concerned about how this transaction occurred. Please also confirm whether my card details have been compromised."
+            },
+            {
+                "speaker": "agent",
+                "text": "We completely understand your concern. We have registered a dispute request for the unauthorized transaction. Our fraud investigation team will review the case, which may take 7–10 working days. Meanwhile, we will issue a replacement credit card within 5 working days."
+            },
+            {
+                "speaker": "customer",
+                "text": "Thank you for initiating the dispute. However, the transaction amount is quite large and has impacted my available credit limit. Will I be required to pay this amount in my upcoming billing cycle while the investigation is ongoing?"
+            },
+            {
+                "speaker": "agent",
+                "text": "Please do not worry. The disputed amount will be temporarily reversed as a provisional credit within 3 working days, and you will not be liable to pay it during the investigation period. We recommend monitoring your account regularly for any further suspicious activity."
+            },
+            {
+                "speaker": "customer",
+                "text": "I appreciate the prompt action taken. Kindly share the complaint reference number for my records and confirm once the provisional credit is applied to my account."
+            },
+            {
+                "speaker": "agent",
+                "text": "Your complaint has been registered with reference number CC784512. The provisional credit will reflect in your account within 72 hours. We assure you that we are taking this matter seriously and will update you once the investigation is complete."
+            }
+        ]
+    },
+    {
+        "conversation_id": 5,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Dear Team, I have observed that the EMI for my personal loan (Loan Account No: PL90231) has been deducted twice this month from my savings account. The EMI amount of ₹14,350 was debited on 5th April as scheduled, but I see another debit of the same amount on 7th April. This has affected my monthly budget significantly. Kindly check and reverse the excess deduction at the earliest."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, thank you for contacting us. We regret the inconvenience caused. We have checked the initial details and can confirm that two debit entries are reflecting in our system. We are forwarding this to our loan servicing team for further investigation. Please allow us 3–5 working days to review the matter."
+            },
+            {
+                "speaker": "customer",
+                "text": "I understand investigations take time, but this is my hard-earned money. The unexpected deduction has caused my account balance to go very low, and I have other payments scheduled this week. Can this be resolved faster?"
+            },
+            {
+                "speaker": "agent",
+                "text": "We completely understand your concern. Upon reviewing the transaction logs, it appears that the second deduction may have been triggered due to a technical processing delay from the previous month’s auto-debit cycle. We are initiating an urgent refund request for the extra EMI amount. The refund should reflect within 2 working days."
+            },
+            {
+                "speaker": "customer",
+                "text": "Thank you for the update. Kindly confirm whether this issue will impact my loan repayment record or credit score in any way. I do not want this technical error to affect my financial profile."
+            },
+            {
+                "speaker": "agent",
+                "text": "Please be assured that this duplicate deduction will not impact your loan repayment history or credit score. The excess EMI will be refunded, and the system will reflect only one valid EMI payment for this month. We sincerely apologize for the inconvenience caused."
+            }
+        ]
+    },
+    {
+        "conversation_id": 6,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Dear Sir/Madam, I have received my electricity bill for the month of May, and the total amount is ₹8,940, which is unusually high compared to my average monthly bill of ₹2,500–₹3,000. There has been no significant increase in usage at my residence. I suspect there might be a billing error or incorrect meter reading. Kindly review this matter urgently."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, thank you for contacting the Electricity Board. We understand your concern regarding the high bill amount. As per our system records, the bill has been generated based on the meter reading taken on 30th April. Could you please confirm if there have been any additional appliances installed recently?"
+            },
+            {
+                "speaker": "customer",
+                "text": "No, there have been no new appliances installed. In fact, my family was out of town for almost 10 days last month, which should have reduced consumption. This bill amount seems completely incorrect."
+            },
+            {
+                "speaker": "agent",
+                "text": "Thank you for the clarification. We will arrange for a re-verification of your meter reading. A technician will visit your premises within 3 working days to inspect the meter and confirm the reading accuracy."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please ensure that the inspection is done soon. The bill due date is approaching, and I do not want any late payment penalties due to this issue. Should I pay the full amount meanwhile?"
+            },
+            {
+                "speaker": "agent",
+                "text": "You may pay the average bill amount based on your last three months’ consumption to avoid late fees. Once the inspection is completed, any excess charged amount will be adjusted in the next billing cycle."
+            },
+            {
+                "speaker": "customer",
+                "text": "The technician visited today and mentioned that the meter reading recorded was indeed higher than expected. He said further internal testing might be required. I am worried this issue may continue next month as well."
+            },
+            {
+                "speaker": "agent",
+                "text": "We appreciate your patience. Based on the technician’s preliminary report, we are initiating a detailed meter accuracy test. If any fault is detected, the meter will be replaced and billing corrections will be made accordingly."
+            },
+            {
+                "speaker": "customer",
+                "text": "Thank you for the update. I request that this issue be resolved before the next billing cycle, as repeated high bills would cause financial strain. Please keep me informed about the test results."
+            }
+        ]
+    },
+    {
+        "conversation_id": 7,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "Hello, since yesterday evening my DTH connection is showing “No Signal” on all channels. I have already checked the cable connections and restarted the set-top box multiple times, but the issue remains. Additionally, it is also displaying a message saying my subscription has expired, even though I renewed my annual plan last month. Kindly resolve this immediately."
+            },
+            {
+                "speaker": "agent",
+                "text": "Dear Customer, we regret the inconvenience caused. As per our system, your subscription is active until March next year. The “subscription expired” message appears to be a temporary signal synchronization issue. Please unplug the set-top box from power for 5 minutes and then reconnect it."
+            },
+            {
+                "speaker": "customer",
+                "text": "I have already tried unplugging and restarting as suggested earlier. The message is still showing, and no channels are working. This is quite frustrating, especially during prime time when my family wants to watch TV."
+            },
+            {
+                "speaker": "agent",
+                "text": "Thank you for confirming. We are sending a signal refresh request to your set-top box from our end. Kindly keep your device switched on for the next 10 minutes. If the issue persists, we will schedule a technician visit to check the dish alignment and signal strength."
+            },
+            {
+                "speaker": "customer",
+                "text": "The channels have started working after the signal refresh. However, please ensure such issues do not repeat frequently. Thank you for the quick assistance."
+            }
+        ]
+    }
+]

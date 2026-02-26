@@ -1,0 +1,70 @@
+[
+    {
+        "speaker": "customer",
+        "text": "I am experiencing extremely slow internet speed on my Airtel Xstream Fiber connection for the past three days. I am subscribed to a 200 Mbps plan, but the speed test shows barely 25–30 Mbps, especially during evening hours. This is severely affecting my work-from-home meetings."
+    },
+    {
+        "speaker": "agent",
+        "text": "We regret the inconvenience caused. Kindly confirm if you have tried restarting the router and checking the speed using a wired connection instead of WiFi."
+    },
+    {
+        "speaker": "customer",
+        "text": "Yes, I have restarted the router multiple times and also tested using a LAN cable. The speed remains consistently low."
+    },
+    {
+        "speaker": "agent",
+        "text": "Thank you for confirming. We are running a remote diagnostic test on your connection. There appears to be high bandwidth utilization in your area during peak hours."
+    },
+    {
+        "speaker": "customer",
+        "text": "This is not acceptable. I am paying for a high-speed plan specifically to avoid such issues. Please provide a permanent solution."
+    },
+    {
+        "speaker": "agent",
+        "text": "We understand your concern. We are escalating this issue to our network optimization team. Additionally, a technician visit can be arranged to inspect the router and fiber line if required."
+    },
+    {
+        "speaker": "customer",
+        "text": "Please schedule the technician visit at the earliest and ensure the issue is resolved permanently."
+    },
+    {
+        "speaker": "agent",
+        "text": "A technician visit has been scheduled for tomorrow between 11 AM and 1 PM. We will ensure proper resolution and follow up after the visit."
+    }
+]
+
+
+[
+    {
+        "speaker": "customer",
+        "text": "I have been charged twice for my Airtel Xstream Fiber broadband bill for the month of July. The amount of ₹1,999 was deducted two times from my bank account on the same day. Kindly check and refund the extra amount at the earliest."
+    },
+    {
+        "speaker": "agent",
+        "text": "We apologize for the inconvenience caused. We are reviewing the transaction details from our billing system. Could you please confirm the last four digits of your registered mobile number?"
+    },
+    {
+        "speaker": "customer",
+        "text": "The last four digits are 4821. Please note that both transactions are clearly visible in my bank statement."
+    },
+    {
+        "speaker": "agent",
+        "text": "Thank you for the confirmation. We can see that one transaction was successful and the second appears to be a duplicate payment due to a gateway delay."
+    },
+    {
+        "speaker": "customer",
+        "text": "This has affected my monthly budget. I would appreciate if the refund is processed urgently."
+    },
+    {
+        "speaker": "agent",
+        "text": "We completely understand your concern. The duplicate amount has been marked for refund and will be credited back to your original payment method within 3 working days."
+    },
+    {
+        "speaker": "customer",
+        "text": "Kindly send me a confirmation once the refund is initiated."
+    },
+    {
+        "speaker": "agent",
+        "text": "The refund request has been successfully initiated. You will receive an SMS and email confirmation shortly."
+    }
+]

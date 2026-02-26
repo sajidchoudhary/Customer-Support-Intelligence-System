@@ -1,0 +1,300 @@
+[
+    {
+        "conversation_id": 101,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I would like to request cancellation of my Airtel Xstream Fiber broadband connection as I am relocating next month. Please initiate disconnection and refund for the unused period."
+            },
+            {
+                "speaker": "agent",
+                "text": "We are sorry to hear that you wish to cancel the connection. Would you like to consider relocation of the service instead?"
+            },
+            {
+                "speaker": "customer",
+                "text": "Relocation is not possible as Airtel is not available in my new location. Please proceed with cancellation and confirm refund timeline."
+            },
+            {
+                "speaker": "agent",
+                "text": "Your disconnection request has been registered. The refund for unused validity will be processed within 7 working days after equipment collection."
+            }
+        ]
+    },
+    {
+        "conversation_id": 102,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "My Airtel broadband connection has completely stopped working since morning. The router shows red light and there is no internet connectivity. Please check urgently."
+            },
+            {
+                "speaker": "agent",
+                "text": "We regret the inconvenience. We are checking your connection status remotely. Please confirm if the router power cable is properly connected."
+            },
+            {
+                "speaker": "customer",
+                "text": "Yes, all cables are properly connected. Still no internet."
+            },
+            {
+                "speaker": "agent",
+                "text": "We have identified a signal issue in your area. Our technical team is working on restoration. Expected resolution time is 4 hours."
+            }
+        ]
+    },
+    {
+        "conversation_id": 103,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I am experiencing very slow internet speed despite having a 200 Mbps Airtel plan. Speed tests are showing only 20 Mbps. Kindly investigate."
+            },
+            {
+                "speaker": "agent",
+                "text": "We understand your concern. Please try restarting the router once."
+            },
+            {
+                "speaker": "customer",
+                "text": "I have already restarted it twice. The speed is still slow."
+            },
+            {
+                "speaker": "agent",
+                "text": "We are scheduling a technician visit to inspect the connection and check for bandwidth configuration issues."
+            }
+        ]
+    },
+    {
+        "conversation_id": 104,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "The Airtel router provided to me is overheating and frequently restarting. This seems like a hardware problem."
+            },
+            {
+                "speaker": "agent",
+                "text": "Thank you for informing us. We will arrange a router replacement if required. A technician visit has been scheduled."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please ensure the replacement device is tested before installation."
+            },
+            {
+                "speaker": "agent",
+                "text": "Certainly, our technician will replace the router after verifying the issue."
+            }
+        ]
+    },
+    {
+        "conversation_id": 105,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I recently shifted to a new apartment and would like to request relocation of my Airtel broadband connection."
+            },
+            {
+                "speaker": "agent",
+                "text": "Please share your new address and preferred installation date."
+            },
+            {
+                "speaker": "customer",
+                "text": "Sharing the new address. Kindly schedule installation this weekend."
+            },
+            {
+                "speaker": "agent",
+                "text": "Installation has been scheduled for Saturday between 10 AM and 1 PM."
+            }
+        ]
+    },
+    {
+        "conversation_id": 106,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I was charged twice for my broadband bill this month. The payment was deducted two times from my account."
+            },
+            {
+                "speaker": "agent",
+                "text": "We apologize for the inconvenience. We are reviewing the duplicate transaction."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please ensure the extra payment is refunded at the earliest."
+            },
+            {
+                "speaker": "agent",
+                "text": "The duplicate amount will be refunded within 3 working days."
+            }
+        ]
+    },
+    {
+        "conversation_id": 107,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I recently upgraded my Airtel broadband plan to 300 Mbps, but my account still shows the old 100 Mbps plan. Kindly update the subscription immediately."
+            },
+            {
+                "speaker": "agent",
+                "text": "Thank you for contacting us. We are checking the plan change request in our system."
+            },
+            {
+                "speaker": "customer",
+                "text": "The upgrade amount has already been deducted from my account."
+            },
+            {
+                "speaker": "agent",
+                "text": "We can confirm the payment has been received. However, the backend plan update is still pending."
+            },
+            {
+                "speaker": "customer",
+                "text": "This is causing inconvenience as I need higher speed for office work. Please expedite."
+            },
+            {
+                "speaker": "agent",
+                "text": "We have escalated your request to the technical provisioning team."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please confirm the exact time when the upgraded speed will be activated."
+            },
+            {
+                "speaker": "agent",
+                "text": "The new plan will be activated within the next 2 hours."
+            },
+            {
+                "speaker": "customer",
+                "text": "Kindly ensure there is no additional charge applied next month."
+            },
+            {
+                "speaker": "agent",
+                "text": "Rest assured, billing will reflect only the upgraded plan charges from the activation date."
+            }
+        ]
+    },
+    {
+        "conversation_id": 108,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "My Airtel WiFi has not been working since morning, and my neighbors are also facing the same issue. Is there a service outage in the area?"
+            },
+            {
+                "speaker": "agent",
+                "text": "Yes, there is an unplanned service outage due to fiber cable damage in your locality."
+            },
+            {
+                "speaker": "customer",
+                "text": "How long will it take to restore the service?"
+            },
+            {
+                "speaker": "agent",
+                "text": "Our technical team is working on resolving the issue. Expected restoration time is 6 hours."
+            },
+            {
+                "speaker": "customer",
+                "text": "This is the second outage this month. It is affecting my work-from-home schedule."
+            },
+            {
+                "speaker": "agent",
+                "text": "We understand your concern and apologize for the inconvenience."
+            },
+            {
+                "speaker": "customer",
+                "text": "Will I receive compensation for the downtime?"
+            },
+            {
+                "speaker": "agent",
+                "text": "We can raise a downtime waiver request once service is restored."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please ensure the waiver is processed automatically."
+            },
+            {
+                "speaker": "agent",
+                "text": "We will update your account with applicable service credits after restoration."
+            }
+        ]
+    },
+    {
+        "conversation_id": 109,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I am unable to log in to my Airtel Thanks app to view my broadband account details. It shows “Invalid credentials” despite entering correct password."
+            },
+            {
+                "speaker": "agent",
+                "text": "Kindly try resetting your password using the “Forgot Password” option."
+            },
+            {
+                "speaker": "customer",
+                "text": "I tried resetting, but I am not receiving the OTP on my registered number."
+            },
+            {
+                "speaker": "agent",
+                "text": "We are checking the OTP delivery logs. Please confirm your registered mobile number."
+            },
+            {
+                "speaker": "customer",
+                "text": "The registered number is 98XXXXXX21."
+            },
+            {
+                "speaker": "agent",
+                "text": "We have refreshed your account authentication settings. Please try again now."
+            },
+            {
+                "speaker": "customer",
+                "text": "I am now able to log in successfully."
+            },
+            {
+                "speaker": "agent",
+                "text": "We are glad the issue is resolved. Let us know if you need further assistance."
+            }
+        ]
+    },
+    {
+        "conversation_id": 110,
+        "conversation": [
+            {
+                "speaker": "customer",
+                "text": "I have raised multiple complaints regarding slow internet speed over the last two weeks, but the issue still persists. I would like to escalate this matter."
+            },
+            {
+                "speaker": "agent",
+                "text": "We apologize for the inconvenience caused. Please share your complaint reference numbers."
+            },
+            {
+                "speaker": "customer",
+                "text": "The complaint numbers are 556781 and 556982."
+            },
+            {
+                "speaker": "agent",
+                "text": "We see that previous complaints were marked resolved after remote troubleshooting."
+            },
+            {
+                "speaker": "customer",
+                "text": "The issue was never resolved. The speed drops every evening."
+            },
+            {
+                "speaker": "agent",
+                "text": "We are escalating this to our senior technical team for deeper analysis."
+            },
+            {
+                "speaker": "customer",
+                "text": "Please provide a definite resolution timeline."
+            },
+            {
+                "speaker": "agent",
+                "text": "A senior engineer visit has been scheduled within 24 hours."
+            },
+            {
+                "speaker": "customer",
+                "text": "Kindly ensure permanent resolution this time."
+            },
+            {
+                "speaker": "agent",
+                "text": "Your case has been marked high priority, and we will ensure proper resolution and follow-up."
+            }
+        ]
+    }
+]

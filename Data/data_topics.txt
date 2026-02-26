@@ -1,0 +1,39 @@
+1️⃣ Credit Card – Unauthorized Transaction
+
+Customer reports unknown transaction on card and requests immediate block + refund.
+
+2️⃣ Personal Loan – EMI Deducted Twice
+
+Customer claims EMI auto-debited two times in same month.
+
+3️⃣ Electricity Bill – Incorrect High Charges
+
+Customer disputes unusually high electricity bill.
+
+4️⃣ DTH / TV Connection – No Signal Issue
+
+Set-top box showing “No Signal” or subscription expired incorrectly.
+
+5️⃣ E-commerce – Order Delivered but Not Received
+
+Customer says product marked delivered but not received.
+
+6️⃣ Health Insurance – Claim Rejected
+
+Customer upset about claim rejection after hospitalization.
+
+7️⃣ Gas Cylinder Booking – Not Delivered
+
+Customer booked LPG refill but not delivered after several days.
+
+8️⃣ Broadband – Slow Speed Complaint
+
+Internet working but speed much lower than plan.
+
+9️⃣ Mobile Network – No Network / Call Drop
+
+Frequent call drops and poor signal coverage.
+
+🔟 Bank Account – Account Frozen
+
+Customer account frozen due to KYC issue; salary stuck.
