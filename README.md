@@ -140,7 +140,7 @@ The system classifies conversations into one of the following 10 categories:
 
 
 
-\### 1 Clone Repository
+\## 1 Clone Repository
 
 
 
@@ -210,26 +210,15 @@ Input Format
 
 The system expects a JSON list of conversation messages:
 
-
-
-\[
-
-&nbsp; {
-
-&nbsp;   "speaker": "customer",
-
-&nbsp;   "text": "I would like to cancel my broadband connection."
-
-&nbsp; },
-
-&nbsp; {
-
-&nbsp;   "speaker": "agent",
-
-&nbsp;   "text": "Your cancellation request has been registered."
-
-&nbsp; }
-
+[
+  {
+    "speaker": "customer",
+    "text": "I would like to cancel my broadband connection."
+  },
+  {
+    "speaker": "agent",
+    "text": "Your cancellation request has been registered."
+  }
 ]
 
 
