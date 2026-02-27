@@ -1,7 +1,6 @@
-import json
-from typing import List, Dict
-from transformers import pipeline
 import torch
+from typing import Dict
+from transformers import pipeline
 
 
 # =========================================================
@@ -22,33 +21,7 @@ TELECOM_TOPICS = [
 
 
 # =========================================================
-# Data Loader
-# =========================================================
-class DataLoader:
-
-    def __init__(self, file_path: str = None, data: List[Dict] = None):
-        self.file_path = file_path
-        self.data = data
-
-    def load_data(self) -> List[Dict]:
-
-        if self.file_path:
-            with open(self.file_path, "r", encoding="utf-8") as f:
-                data = json.load(f)
-        else:
-            data = self.data
-
-        if isinstance(data, dict):
-            data = [data]
-
-        if not isinstance(data, list):
-            raise ValueError("Input must be list of conversations")
-
-        return data
-
-
-# =========================================================
-# Zero-Shot Topic Classifier
+# Zero-Shot Topic Classifier (Summary-Based)
 # =========================================================
 class ZeroShotTopicClassifier:
 
@@ -62,71 +35,40 @@ class ZeroShotTopicClassifier:
             device=self.device,
         )
 
-    def classify(self, text: str) -> Dict:
+    def classify_summary(self, summary_text: str) -> Dict:
+        """
+        Classifies topic based ONLY on summarized text
+        """
+
+        if not summary_text or len(summary_text.strip()) == 0:
+            raise ValueError("Summary text cannot be empty.")
 
         result = self.classifier(
-            text,
+            summary_text,
             candidate_labels=TELECOM_TOPICS,
-            multi_label=False,  # IMPORTANT → only one topic
+            multi_label=False,
         )
 
         return {
-            "topic": result["labels"][0],
+            "predicted_topic": result["labels"][0],
             "confidence": round(result["scores"][0], 4),
         }
 
 
 # =========================================================
-# Topic Pipeline
-# =========================================================
-class ConversationTopicPipeline:
-
-    def __init__(self, file_path: str = None, data: List[Dict] = None):
-        self.data_loader = DataLoader(file_path=file_path, data=data)
-        self.classifier = ZeroShotTopicClassifier()
-
-    def run(self) -> List[Dict]:
-
-        raw_data = self.data_loader.load_data()
-        results = []
-
-        for conversation in raw_data:
-
-            conversation_id = conversation["conversation_id"]
-
-            full_text = ""
-            for msg in conversation["conversation"]:
-                full_text += msg["text"] + " "
-
-            print(f"Classifying Conversation {conversation_id}...")
-
-            prediction = self.classifier.classify(full_text)
-
-            results.append(
-                {
-                    "conversation_id": conversation_id,
-                    "predicted_topic": prediction["topic"],
-                    "confidence": prediction["confidence"],
-                }
-            )
-
-        return results
-
-
-# =========================================================
-# Execution
+# Example Usage (For Testing)
 # =========================================================
 if __name__ == "__main__":
 
-    json_path = "data_preparation/airtel_email_structured_data.json"
+    # Example summary coming from Streamlit UI
+    sample_summary = """
+    Customer reports persistent slow internet speed despite multiple router resets.
+    Troubleshooting steps were provided but issue remains unresolved and customer
+    requests escalation.
+    """
 
-    pipeline = ConversationTopicPipeline(file_path=json_path)
-    results = pipeline.run()
+    classifier = ZeroShotTopicClassifier()
+    prediction = classifier.classify_summary(sample_summary)
 
-    print("\n" + "=" * 60)
-
-    for r in results:
-        print(f"\nConversation ID: {r['conversation_id']}")
-        print("Predicted Topic:", r["predicted_topic"])
-        print("Confidence:", r["confidence"])
-        print("-" * 60)
+    print("\nPredicted Topic:", prediction["predicted_topic"])
+    print("Confidence:", prediction["confidence"])

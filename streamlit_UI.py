@@ -5,7 +5,7 @@ import json
 
 from summarization import ConversationSummarizationPipeline
 from sentiment_analysis import ConversationEmotionPipeline
-from topic_modeling import ConversationTopicPipeline
+from topic_modeling import ZeroShotTopicClassifier
 
 
 # =========================================================
@@ -16,7 +16,28 @@ st.title("📞 Customer Support Intelligence Dashboard")
 
 st.markdown("Paste conversation JSON (list of messages) below:")
 
-# Default example
+
+# =========================================================
+# Cache Heavy Models (IMPORTANT 🚀)
+# =========================================================
+@st.cache_resource
+def load_summarizer():
+    return ConversationSummarizationPipeline(data=None)
+
+
+@st.cache_resource
+def load_emotion_pipeline():
+    return ConversationEmotionPipeline(data=None)
+
+
+@st.cache_resource
+def load_topic_classifier():
+    return ZeroShotTopicClassifier()
+
+
+# =========================================================
+# Default Example
+# =========================================================
 default_input = """
 [
     {
@@ -44,6 +65,7 @@ conversation_input = st.text_area(
     height=300,
 )
 
+
 # =========================================================
 # Analyze Button
 # =========================================================
@@ -52,47 +74,60 @@ if st.button("Analyze Conversation"):
     try:
         conversation_messages = json.loads(conversation_input)
 
-        # Convert into pipeline format
         structured_input = [
             {"conversation_id": 1, "conversation": conversation_messages}
         ]
 
-        # =============================
-        # Run Summarization
-        # =============================
-        summarizer = ConversationSummarizationPipeline(data=structured_input)
-        summary_result = summarizer.run()[0]["summary"]
+        # Load Cached Models
+        summarizer = load_summarizer()
+        emotion_pipeline = load_emotion_pipeline()
+        topic_classifier = load_topic_classifier()
 
         # =============================
-        # Run Sentiment
+        # Summarization
         # =============================
-        sentiment_pipeline = ConversationEmotionPipeline(data=structured_input)
-        sentiment_result = sentiment_pipeline.run()[0]
+        summarizer.data_loader.data = structured_input
+        summary_output = summarizer.run()[0]
+
+        summary_text = summary_output["summary"]
 
         # =============================
-        # Run Topic Classification
+        # Emotion Detection
         # =============================
-        topic_pipeline = ConversationTopicPipeline(data=structured_input)
-        topic_result = topic_pipeline.run()[0]
+        emotion_pipeline.data_loader.data = structured_input
+        emotion_result = emotion_pipeline.run()[0]
+
+        # =============================
+        # Topic Classification (on summary)
+        # =============================
+        topic_result = topic_classifier.classify_summary(summary_text)
 
         # =============================
         # Display Results
         # =============================
-        st.subheader("📝 Summary")
-        st.write(summary_result)
+        st.subheader("📝 Conversation Summary")
+        st.write(summary_text)
+        st.caption(f"Original Tokens: {summary_output['original_token_count']}")
+
+        st.divider()
 
         col1, col2 = st.columns(2)
 
         with col1:
             st.subheader("👤 Customer Emotion")
-            st.write(sentiment_result["customer_emotion"])
+            st.write(f"Emotion: {emotion_result['customer_emotion']}")
+            st.write(f"Confidence: {emotion_result['customer_confidence']}")
 
         with col2:
             st.subheader("🎧 Agent Emotion")
-            st.write(sentiment_result["agent_emotion"])
+            st.write(f"Emotion: {emotion_result['agent_emotion']}")
+            st.write(f"Confidence: {emotion_result['agent_confidence']}")
 
-        st.subheader("🏷 Predicted Topic")
-        st.write(f"{topic_result['predicted_topic']}")
+        st.divider()
+
+        st.subheader("🏷 Predicted Topic (From Summary)")
+        st.write(f"Topic: {topic_result['predicted_topic']}")
+        st.write(f"Confidence: {topic_result['confidence']}")
 
     except Exception as e:
         st.error(f"Error: {e}")

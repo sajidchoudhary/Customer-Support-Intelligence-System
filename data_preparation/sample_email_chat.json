@@ -68,3 +68,153 @@
         "text": "The refund request has been successfully initiated. You will receive an SMS and email confirmation shortly."
     }
 ]
+
+
+
+
+[
+    {
+        "speaker": "customer",
+        "text": "Hello, I am writing regarding my Airtel Xstream Fiber connection. For the past week, I have been experiencing extremely slow internet speeds, frequent packet drops, and intermittent disconnections. I am subscribed to the 300 Mbps plan, but during peak evening hours, the speed drops to around 20–30 Mbps. This is severely impacting my work, especially video conferencing and cloud-based development tasks."
+    },
+    {
+        "speaker": "agent",
+        "text": "We sincerely apologize for the inconvenience caused. We understand how important a stable high-speed connection is for work-from-home users. Could you please confirm your registered mobile number and whether you have already tried basic troubleshooting steps such as restarting the router and checking the connection through a LAN cable?"
+    },
+    {
+        "speaker": "customer",
+        "text": "Yes, I have restarted the router multiple times over the last few days. I have also connected my laptop directly via LAN cable to eliminate WiFi issues. The problem still persists. Additionally, I ran multiple speed tests at different times of the day, and the results are consistently below 50 Mbps during peak hours."
+    },
+    {
+        "speaker": "agent",
+        "text": "Thank you for confirming. I am running a remote diagnostic test on your connection. Kindly allow me a moment. Based on initial diagnostics, there appears to be congestion in your local node during evening hours, which may be causing bandwidth throttling."
+    },
+    {
+        "speaker": "customer",
+        "text": "Congestion in the local node should not be my problem. I am paying for a premium plan to avoid exactly these kinds of issues. I switched from another provider specifically for better reliability. This is very disappointing."
+    },
+    {
+        "speaker": "agent",
+        "text": "We completely understand your concern. Network congestion during peak hours can sometimes occur due to high simultaneous usage in certain areas. We are escalating this issue to our network optimization team for further analysis and corrective action."
+    },
+    {
+        "speaker": "customer",
+        "text": "This issue has already been ongoing for a week. I cannot keep facing this daily. My meetings get disconnected, file uploads fail, and sometimes VPN connections drop unexpectedly. This is affecting my professional credibility."
+    },
+    {
+        "speaker": "agent",
+        "text": "We sincerely regret the inconvenience. As an immediate step, we can schedule a technician visit to inspect the router, fiber line, signal strength, and junction box at your premises. Would tomorrow between 10 AM and 1 PM be convenient for you?"
+    },
+    {
+        "speaker": "customer",
+        "text": "Yes, please schedule it. But I want this resolved permanently, not just temporarily fixed."
+    },
+    {
+        "speaker": "agent",
+        "text": "The technician visit has been scheduled for tomorrow between 10 AM and 1 PM. You will receive an SMS confirmation shortly. The technician will check signal levels, fiber splicing quality, router firmware version, and replace any faulty components if necessary."
+    },
+    {
+        "speaker": "customer",
+        "text": "The technician visited today and replaced the router, saying the old one might have been overheating. However, the speed is still dropping in the evening. This clearly indicates the issue is not hardware-related."
+    },
+    {
+        "speaker": "agent",
+        "text": "Thank you for the update. Since the router has already been replaced, we will now focus on backend network-level analysis. I am escalating this case to Level 2 technical support for deeper investigation."
+    },
+    {
+        "speaker": "customer",
+        "text": "I appreciate the escalation, but I need a resolution timeline. How long will this take? I cannot keep waiting indefinitely."
+    },
+    {
+        "speaker": "agent",
+        "text": "The Level 2 team typically investigates such issues within 24–48 hours. They will monitor bandwidth allocation, check for oversubscription in your area, and perform traffic rerouting if necessary."
+    },
+    {
+        "speaker": "customer",
+        "text": "Also, I would like compensation for the degraded service quality over the past week. I am paying for 300 Mbps and receiving less than 10% of that during peak hours."
+    },
+    {
+        "speaker": "agent",
+        "text": "We understand your concern. Once the issue is resolved, we can initiate a service quality review and process a pro-rated refund for the affected period. Please allow us to resolve the technical issue first."
+    },
+    {
+        "speaker": "customer",
+        "text": "It has now been 48 hours since escalation, and the speed is still unstable. During non-peak hours, I get 280–290 Mbps, which is acceptable. But from 6 PM to 11 PM, it drops drastically."
+    },
+    {
+        "speaker": "agent",
+        "text": "Thank you for your patience. The Level 2 team has identified heavy utilization in your area distribution node. A capacity upgrade is being scheduled, which will involve installing additional bandwidth provisioning equipment."
+    },
+    {
+        "speaker": "customer",
+        "text": "When will this capacity upgrade happen? I need an exact date."
+    },
+    {
+        "speaker": "agent",
+        "text": "The upgrade is tentatively scheduled within the next 3–5 business days. We are prioritizing your locality due to multiple complaints."
+    },
+    {
+        "speaker": "customer",
+        "text": "Multiple complaints? That means this is a widespread issue. Why were new connections added if the infrastructure couldn’t handle the load?"
+    },
+    {
+        "speaker": "agent",
+        "text": "We understand your frustration. Network expansion sometimes temporarily increases load before infrastructure upgrades are completed. We sincerely apologize for the inconvenience."
+    },
+    {
+        "speaker": "customer",
+        "text": "I expect transparent communication. Please confirm whether I should consider switching providers if this cannot be resolved permanently."
+    },
+    {
+        "speaker": "agent",
+        "text": "We truly value you as a customer and would not want you to switch. We are committed to resolving this permanently. Additionally, we can offer a one-month complimentary speed boost upgrade once the issue is fixed."
+    },
+    {
+        "speaker": "customer",
+        "text": "I am not interested in temporary upgrades. I want stable service as per my current plan."
+    },
+    {
+        "speaker": "agent",
+        "text": "Understood. We respect your decision. I will personally monitor this ticket and provide you with updates."
+    },
+    {
+        "speaker": "customer",
+        "text": "It has now been five days. I am still facing occasional drops, though slightly improved. The speed is now around 120 Mbps during peak hours, which is better but still not acceptable for a 300 Mbps plan."
+    },
+    {
+        "speaker": "agent",
+        "text": "The network capacity upgrade has been partially implemented. Additional equipment installation is scheduled for tomorrow night during maintenance hours."
+    },
+    {
+        "speaker": "customer",
+        "text": "Please ensure there is no downtime during my working hours."
+    },
+    {
+        "speaker": "agent",
+        "text": "Maintenance will occur between 2 AM and 4 AM to avoid disruption."
+    },
+    {
+        "speaker": "customer",
+        "text": "After last night’s upgrade, I am finally receiving 280–300 Mbps even during peak hours. The connection appears stable so far."
+    },
+    {
+        "speaker": "agent",
+        "text": "We are delighted to hear that your connection is now stable. Our network team confirms that additional bandwidth capacity has been successfully provisioned."
+    },
+    {
+        "speaker": "customer",
+        "text": "Thank you for resolving the issue. However, I still request compensation for the 10 days of degraded service."
+    },
+    {
+        "speaker": "agent",
+        "text": "We have reviewed your case and approved a 10-day pro-rated refund. The amount will be adjusted in your next billing cycle."
+    },
+    {
+        "speaker": "customer",
+        "text": "I appreciate the resolution and refund. Please ensure this issue does not recur."
+    },
+    {
+        "speaker": "agent",
+        "text": "We assure you that your area’s upgraded infrastructure will prevent recurrence of this issue. Thank you for your patience and continued trust in Airtel."
+    }
+]
